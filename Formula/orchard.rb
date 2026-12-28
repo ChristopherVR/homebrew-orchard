@@ -2,9 +2,9 @@
 class Orchard < Formula
   desc "macOS subsystem for Linux: run macOS apps as windows on your desktop"
   homepage "https://christophervr.github.io/wsm-rs/"
-  url "https://github.com/ChristopherVR/wsm-rs/releases/download/v0.1.30/orchard-linux-x64.tar.gz"
-  version "0.1.30"
-  sha256 "aeee74c83d3e7ac80df4f6171ecd603d9385a2d55f363ee6f6e911609c0684ec"
+  url "https://github.com/ChristopherVR/wsm-rs/releases/download/v0.1.31/orchard-linux-x64.tar.gz"
+  version "0.1.31"
+  sha256 "3e56a841e725af2f36a9ae6137e5ba27a50de75151b974b8e2ce7bed51a80570"
   license any_of: ["MIT", "Apache-2.0"]
 
   livecheck do
